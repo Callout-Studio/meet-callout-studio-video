@@ -1,0 +1,254 @@
+[
+ {
+  "shot": "S01",
+  "title": "A new note",
+  "time": "0:00.0 to 0:05.6, 5.6 s",
+  "vo": "So you take notes.",
+  "idea": "One huge title is typed from the very first frame. The caret rests and blinks, then the camera pulls back and shows that this is the real Obsidian.",
+  "stills": [
+   "title",
+   "window"
+  ]
+ },
+ {
+  "shot": "S02",
+  "title": "Four notes at once",
+  "time": "0:05.6 to 0:11.1, 5.6 s",
+  "vo": "Meeting notes, ideas at 2 a.m., and a to-do list that keeps growing.",
+  "idea": "A meeting, ideas on the phone at two in the morning, and a to-do list that never ends. First the phone alone, large and close, then the whole desk. Three of them are typed at the same time, each with its own caret.",
+  "stills": [
+   "night",
+   "desk"
+  ]
+ },
+ {
+  "shot": "S03",
+  "title": "The important thing gets buried",
+  "time": "0:11.1 to 0:16.7, 5.6 s",
+  "vo": "Somewhere in there, the important stuff gets buried.",
+  "idea": "The line about Friday stays alone, and rows from other notes fall on it until it can hardly be seen.",
+  "stills": [
+   "heap"
+  ]
+ },
+ {
+  "shot": "S04",
+  "title": "They all look the same",
+  "time": "0:16.7 to 0:22.3, 5.6 s",
+  "vo": "Callouts help. But you only get a fixed set, and they all look much the same.",
+  "idea": "Obsidian without the plugin. Four different types are typed, and all of them become the same blue box with the same pencil.",
+  "stills": [
+   "same"
+  ]
+ },
+ {
+  "shot": "S05",
+  "title": "The brush comes in",
+  "time": "0:22.3 to 0:27.9, 5.6 s",
+  "vo": "That's why we made Callout Studio.",
+  "idea": "The brush paints the same four boxes, each in its own colour and with its own icon. Then the plugin's name is typed in callout syntax, and only when the typing is done it becomes the logo.",
+  "stills": [
+   "stroke",
+   "raw",
+   "lockup"
+  ]
+ },
+ {
+  "shot": "S06",
+  "title": "Once, and everywhere",
+  "time": "0:27.9 to 0:36.2, 8.4 s",
+  "vo": "Design a callout once, and use it anywhere: as a block, as a heading, or right inside a sentence.",
+  "idea": "The same Launch plan appears in three forms in one note: block, heading, and inside a sentence.",
+  "stills": [
+   "forms"
+  ]
+ },
+ {
+  "shot": "S07",
+  "title": "A new callout in seconds",
+  "time": "0:36.2 to 0:44.6, 8.4 s",
+  "vo": "Making one takes seconds. Name it, pick a color and an icon, and watch it come to life.",
+  "idea": "The plugin's real window: name, colour and icon. The preview always has the colour the hand is on. At the end the window disappears and the plane takes off.",
+  "stills": [
+   "colors",
+   "alive"
+  ]
+ },
+ {
+  "shot": "S08",
+  "title": "While you write",
+  "time": "0:44.6 to 0:50.2, 5.6 s",
+  "vo": "Already typing? Make one on the spot.",
+  "idea": "A name is typed that does not exist yet, and the real list gets shorter until only the row Create is left. The recipe is typed as raw text, and only when the caret leaves it, it becomes a callout.",
+  "stills": [
+   "create",
+   "recipe"
+  ],
+  "note": "In the real plugin Create opens the editor window first. The film leaves it out, because the window was just seen in S07 and there are less than six seconds."
+ },
+ {
+  "shot": "S09",
+  "title": "Your own colours",
+  "time": "0:50.2 to 0:58.5, 8.4 s",
+  "vo": "Colors are yours too. Mix a palette, try a gradient, or keep it subtle. It looks right in light mode and dark.",
+  "idea": "The two colours leave the window, grow and melt into one another. Then a lens of night glides over the note and shows it in dark mode.",
+  "stills": [
+   "melt",
+   "lens"
+  ]
+ },
+ {
+  "shot": "S10",
+  "title": "Eight icon libraries",
+  "time": "0:58.5 to 1:06.9, 8.4 s",
+  "vo": "Looking for the perfect icon? Choose from eight libraries, emoji included, or use your own images.",
+  "idea": "An icon is picked and Choose source opens. The interface disappears and the icons fill the screen. The moment a library's name lights up, all of them change together. At the end, the user's own pictures.",
+  "stills": [
+   "picker",
+   "sources",
+   "lucide",
+   "rpg",
+   "emoji",
+   "own"
+  ],
+  "note": "The names Simple Icons and Octicons are in the list, as in the plugin, without any brand logo."
+ },
+ {
+  "shot": "S11",
+  "title": "Corners, and one word",
+  "time": "1:06.9 to 1:12.4, 5.6 s",
+  "vo": "Rounder corners everywhere? Done. Just one in pink? Add one word.",
+  "idea": "One giant corner gets round together with the real slider. Then the word pink is added, and only one callout changes.",
+  "stills": [
+   "corner",
+   "pink",
+   "one"
+  ],
+  "note": "The violet line on the corner and the dotted line of the old corner are additions of the film, not of the plugin."
+ },
+ {
+  "shot": "S12",
+  "title": "Inside the sentence",
+  "time": "1:12.4 to 1:18.0, 5.6 s",
+  "vo": "And it's built around the way you write.",
+  "idea": "One large sentence is typed in Obsidian, and three words in it take their form the moment the caret has left them.",
+  "stills": [
+   "raw",
+   "pills"
+  ]
+ },
+ {
+  "shot": "S13",
+  "title": "A breath before the music",
+  "time": "1:18.0 to 1:23.6, 5.6 s",
+  "vo": "",
+  "idea": "Quick pieces on the beat, then silence: the brush breathes in, and everything seen so far is drawn into it.",
+  "stills": [
+   "macro",
+   "breath"
+  ]
+ },
+ {
+  "shot": "S14",
+  "title": "Three ways to add and edit",
+  "time": "1:23.6 to 1:29.2, 5.6 s",
+  "vo": "Insert from the ribbon, wrap with a shortcut, and right-click to edit.",
+  "idea": "The music is back. The brush sits on its real button in the ribbon, then a keyboard shortcut, then a right-click and Edit.",
+  "stills": [
+   "quick",
+   "keys",
+   "menu"
+  ],
+  "note": "The plugin has no default shortcut. The three keys are an example of one the user has set."
+ },
+ {
+  "shot": "S15",
+  "title": "Find every callout",
+  "time": "1:29.2 to 1:36.1, 7.0 s",
+  "vo": "Lost track of a callout? Find every one in your vault, in one sidebar.",
+  "idea": "The real search sidebar. Every click makes the note jump, and what was looked for is large and lit while the rest fades.",
+  "stills": [
+   "found"
+  ]
+ },
+ {
+  "shot": "S16",
+  "title": "Real headings",
+  "time": "1:36.1 to 1:43.1, 7.0 s",
+  "vo": "Heading callouts stay real headings, so your outline and links keep their icons and colors too.",
+  "idea": "The headings of the note fold up and fly one by one into the outline, with their icons and colours. Then a link to a heading, with the red flag.",
+  "stills": [
+   "outline",
+   "link"
+  ]
+ },
+ {
+  "shot": "S17",
+  "title": "Moving from another plugin",
+  "time": "1:43.1 to 1:51.5, 8.4 s",
+  "vo": "Moving from another plugin? Bring your callouts along. Already have some in your notes? One scan finds them.",
+  "idea": "A thin line crosses the note: on one side everything is blue, on the other each callout has its own colour and icon. Then the same line scans three notes, and the callouts it finds light up and land in the list.",
+  "stills": [
+   "line",
+   "scan"
+  ],
+  "note": "Only one window of the import is shown, without the notices, so that there is time for the scan."
+ },
+ {
+  "shot": "S18",
+  "title": "Going back",
+  "time": "1:51.5 to 1:57.0, 5.6 s",
+  "vo": "Changed your mind? Go back to an earlier version.",
+  "idea": "Somebody changed too much and everything is orange. The note becomes a clock, the hands turn back to yesterday at 5:18 PM, and the earlier look comes back with them. The same time lands in the list of versions.",
+  "stills": [
+   "clock",
+   "versions"
+  ],
+  "note": "The hands show the right time at the start and at the end. During the fast turn they do not match the digits exactly."
+ },
+ {
+  "shot": "S19",
+  "title": "On your site too",
+  "time": "1:57.0 to 2:04.0, 7.0 s",
+  "vo": "Publishing? They can keep their look on Quartz, Obsidian Publish and Digital Garden.",
+  "idea": "The note does not move. Obsidian disappears around it, and a browser window closes around the same content, with three tabs for the three services.",
+  "stills": [
+   "choose",
+   "site"
+  ],
+  "note": "The design of the sites is invented and neutral on purpose, so that no service is imitated."
+ },
+ {
+  "shot": "S20",
+  "title": "More than thirty languages",
+  "time": "2:04.0 to 2:08.2, 4.2 s",
+  "vo": "All in more than thirty languages.",
+  "idea": "One giant button whose label changes from language to language, and whose width changes with every word.",
+  "stills": [
+   "button"
+  ]
+ },
+ {
+  "shot": "S21",
+  "title": "Back to the same notes",
+  "time": "2:08.2 to 2:16.5, 8.4 s",
+  "vo": "So go ahead. Make every note a little more you.",
+  "idea": "The notes from the beginning, in the same places, and in one wave all of them get their colours. Then the camera pulls back and four more notes land, with all the special callouts.",
+  "stills": [
+   "desk",
+   "all"
+  ]
+ },
+ {
+  "shot": "S22",
+  "title": "Logo and install",
+  "time": "2:16.5 to 2:24.9, 8.4 s",
+  "vo": "Callout Studio. Your callouts, your style. Find it in Obsidian's community plugins.",
+  "idea": "The whole picture shrinks into the logo, name and slogan appear, and the plugin's real page opens. A click on Install throws a fan of callouts and icons.",
+  "stills": [
+   "lockup",
+   "install",
+   "end"
+  ]
+ }
+]
