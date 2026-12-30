@@ -81,7 +81,10 @@ The music matters here. Without it, the AI doesn't know how much time each sente
 You can ask for something like this:
 
 ```
-Here are a few transcripts. I like how they tell a story. Here is my list of features, and here is the music. Write a voiceover for my video in the same style. Split it into shots, and make sure every sentence fits the time of its shot.
+Here are a few transcripts. I like how they tell a story. Here is my
+list of features, and here is the music. Write a voiceover for my video
+in the same style. Split it into shots, and make sure every sentence
+fits the time of its shot.
 ```
 
 And expect to rewrite it. Here are a few lines from the first version next to the final ones:
@@ -146,7 +149,10 @@ In [docs/assets/reference-real-obsidian](docs/assets/reference-real-obsidian/) y
 Which method is right for you? If your project is a website, or an app that is built like one, you can probably save the real pages too. For anything else, like most phone apps, stay with SVGs. If you're not sure, ask the AI:
 
 ```
-Here is my project, and here is my list of shots. Tell me which screens and pictures I need for each shot, and what is the best way to get them: saving the real pages, SVGs, or screenshots. They have to stay sharp when the camera zooms in. Explain your choice before you start.
+Here is my project, and here is my list of shots. Tell me which screens
+and pictures I need for each shot, and what is the best way to get them:
+saving the real pages, SVGs, or screenshots. They have to stay sharp
+when the camera zooms in. Explain your choice before you start.
 ```
 
 ## 5. Build it in Remotion!
