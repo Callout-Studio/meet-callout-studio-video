@@ -1,0 +1,9 @@
+* text=auto eol=lf
+*.png binary
+*.wav binary
+*.mp4 binary
+*.woff2 binary
+*.ttf binary
+remotion/src/obsidian/scenes/*.json linguist-generated
+remotion/src/obsidian/takes/*.json linguist-generated
+docs/assets/ui-light-SVG/*.svg linguist-generated

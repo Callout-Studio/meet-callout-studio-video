@@ -1,0 +1,12 @@
+node_modules/
+out/
+src/.entries/
+__pycache__/
+.DS_Store
+*.log
+
+# The film's own copy of Obsidian and its vault. remotion/scripts/obsidian builds them again.
+remotion/obsidian/
+
+# Working files that are not part of the repository.
+local/

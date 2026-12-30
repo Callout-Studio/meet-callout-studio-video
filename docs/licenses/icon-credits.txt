@@ -1,0 +1,13 @@
+Icon libraries used in the video
+
+Lucide: ISC and MIT, lucide.dev
+Tabler Icons: MIT, tabler.io/icons
+Material Symbols: Apache-2.0, fonts.google.com/icons
+Emoji drawings in the film: Noto Emoji, Apache-2.0, github.com/googlefonts/noto-emoji
+Emoji list and names in the plugin: MIT, github.com/milesj/emojibase
+Octicons: MIT, primer.style/octicons
+Font Awesome Free: CC-BY-4.0, MIT and OFL-1.1, fontawesome.com
+Simple Icons: CC0-1.0, simpleicons.org. Some logos have a licence of their own, see SIMPLE-ICONS-LICENSES.md. All logos stay trademarks of their owners.
+RPG Awesome: BSD-2-Clause, nagoshiashumari.github.io/Rpg-Awesome
+
+The full licence texts are in THIRD-PARTY-NOTICES.md. Both lists come from the plugin, which uses the same icons.
