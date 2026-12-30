@@ -18,6 +18,9 @@ Some people in the comments asked how I made it, so I wrote down what I did and 
 
 I'm not an expert. This was my first motion graphics video, so there may well be better ways to do some of the things here. This is just what worked for me, and I hope it helps you too.
 
+> [!NOTE]
+> Whenever I write "the AI" here, I mean Claude Opus 5.6. That's the one I worked with, but nothing in the process is special to Claude, so you can use any AI you like.
+
 <details>
 <summary><b>TL;DR</b></summary>
 
