@@ -18,17 +18,20 @@ Some people in the comments asked how I made it, so I wrote down what I did and 
 
 I'm not an expert. This was my first motion graphics video, so there may well be better ways to do some of the things here. This is just what worked for me, and I hope it helps you too.
 
-> [!tldr]- Tl;dr 
-> 
-> Here are all the tools I used:
-> 
-> | Part          | What I used                                |
-> | ------------- | ------------------------------------------ |
-> | Picture       | [Remotion](https://remotion.dev)           |
-> | Voice         | [ElevenLabs](https://elevenlabs.io)        |
-> | Music         | [PremiumBeat](https://www.premiumbeat.com) |
-> | Sound effects | [Ocular Sounds](https://ocularsounds.com)  |
-> | Edit          | Final Cut Pro                              |
+<details>
+<summary><b>TL;DR</b></summary>
+
+Here are all the tools I used:
+
+| Part          | What I used                                |
+| ------------- | ------------------------------------------ |
+| Picture       | [Remotion](https://remotion.dev)           |
+| Voice         | [ElevenLabs](https://elevenlabs.io)        |
+| Music         | [PremiumBeat](https://www.premiumbeat.com) |
+| Sound effects | [Ocular Sounds](https://ocularsounds.com)  |
+| Edit          | Final Cut Pro                              |
+
+</details>
 
 ## 0. Get inspired
 
