@@ -222,6 +222,8 @@ I was afraid I would have to place every effect by hand. Luckily these are crazy
 
 <p align="center"><img src="media/readme/final-cut-timeline.png" width="100%" alt="The project in Final Cut Pro: the shots on top, then the voice, the instruments of the music, and the sound effects sorted by type"></p>
 
+Don't let this picture scare you. Final Cut Pro is professional software, but I didn't use even one percent of what it can do. I could have done the same thing in any free video editor. I do recommend looking for one that the AI can control in some way, because it will save you time.
+
 One thing I'm happy I did: I asked it to sort the effects by type, like clicks, typing and whooshes. This way it's easy to see what belongs to what, and to delete what you don't like.
 
 > [!NOTE]
