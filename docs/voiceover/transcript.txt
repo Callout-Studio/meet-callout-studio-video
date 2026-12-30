@@ -1,0 +1,37 @@
+So you use Obsidian. It starts with one empty note. Soon there are meeting notes, ideas at two a.m., and a to-do list that just keeps growing.
+
+Somewhere in there, the important stuff gets buried.
+
+Yes, you can use callouts, but you only get a fixed set, and they all look much the same.
+
+That's why we made Callout Studio.
+
+Design a callout once, and use it anywhere: as a block, as a heading, or right inside a sentence.
+
+Making one takes seconds. Name it, pick a color and an icon, and watch it come to life. Already typing? Make one on the spot.
+
+You can use any colors you want, even gradients. And your colors update automatically to match light or dark mode.
+
+Looking for the perfect icon? There are thousands to choose from, in eight libraries. Still can't find it? Just use your own images.
+
+Change the design once, and every callout follows. For just one, change the metadata.
+
+The plugin is built around the way you write. Everything you need is right where you work.
+
+Insert from the ribbon, wrap with a shortcut, and right-click to edit.
+
+Lost track of a callout? Find every one in your vault, in one sidebar.
+
+Oh, and by the way, heading callouts stay real headings, so your outline and links keep their icons and colors too.
+
+Moving from another plugin? Bring your callouts along. Already have some in your notes? One scan finds them.
+
+Changed your mind? Go back to an earlier version.
+
+Publishing? They can keep their look on Quartz, Obsidian Publish and Digital Garden.
+
+All in more than thirty languages.
+
+So go ahead. Add some color, add some character, and make every note a little more you.
+
+Callout Studio. Your callouts, your style.
