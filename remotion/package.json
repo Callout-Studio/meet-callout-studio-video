@@ -1,0 +1,32 @@
+{
+  "name": "callout-studio-video",
+  "version": "1.0.0",
+  "private": true,
+  "description": "The intro film of Callout Studio: one Remotion composition per shot.",
+  "type": "module",
+  "scripts": {
+    "studio": "remotion studio src/index.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@fontsource-variable/jetbrains-mono": "5.3.1",
+    "@remotion/bundler": "4.0.551",
+    "@remotion/cli": "4.0.551",
+    "@remotion/fonts": "4.0.551",
+    "@remotion/renderer": "4.0.551",
+    "inter-ui": "4.1.1",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "remotion": "4.0.551"
+  },
+  "devDependencies": {
+    "@types/node": "26.6.12",
+    "@types/react": "19.3.4",
+    "@types/react-dom": "19.3.0",
+    "playwright": "1.63.0",
+    "postcss": "^8.5.35",
+    "postcss-selector-parser": "^7.2.1",
+    "typescript": "5.8.3"
+  },
+  "license": "SEE LICENSE IN ../LICENSE"
+}

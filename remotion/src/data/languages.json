@@ -1,0 +1,578 @@
+[
+  {
+    "code": "en",
+    "native": "English",
+    "dir": "ltr",
+    "strings": {
+      "settings": "Settings",
+      "myCalloutTypes": "My callout types",
+      "colorsAndIcons": "Colors and icons",
+      "savedPalettes": "Saved color palettes",
+      "iconLibraries": "Icon libraries",
+      "globalStyling": "Global styling",
+      "headingStyle": "Heading callout style",
+      "inlineStyle": "Inline callout style",
+      "blockStyle": "Block callout style",
+      "createCallout": "Create callout",
+      "cancel": "Cancel"
+    }
+  },
+  {
+    "code": "he",
+    "native": "עברית",
+    "dir": "rtl",
+    "strings": {
+      "settings": "הגדרות",
+      "myCalloutTypes": "סוגי תיבות־ההבלטה שלי",
+      "colorsAndIcons": "צבעים ואייקונים",
+      "savedPalettes": "פלטות צבעים שמורות",
+      "iconLibraries": "ספריות אייקונים",
+      "globalStyling": "עיצוב גלובלי",
+      "headingStyle": "עיצוב תיבת־הבלטה ככותרת",
+      "inlineStyle": "עיצוב תיבת־הבלטה מוטבעת",
+      "blockStyle": "עיצוב תיבת־הבלטה מסוג בלוק",
+      "createCallout": "יצירת תיבת־הבלטה",
+      "cancel": "ביטול"
+    }
+  },
+  {
+    "code": "zh",
+    "native": "简体中文",
+    "dir": "ltr",
+    "strings": {
+      "settings": "设置",
+      "myCalloutTypes": "我的 callout 类型",
+      "colorsAndIcons": "颜色和图标",
+      "savedPalettes": "已保存的调色板",
+      "iconLibraries": "图标库",
+      "globalStyling": "全局样式",
+      "headingStyle": "标题 callout 样式",
+      "inlineStyle": "行内 callout 样式",
+      "blockStyle": "块级 callout 样式",
+      "createCallout": "创建 callout",
+      "cancel": "取消"
+    }
+  },
+  {
+    "code": "zh-tw",
+    "native": "繁體中文",
+    "dir": "ltr",
+    "strings": {
+      "settings": "設定",
+      "myCalloutTypes": "我的 callout 類型",
+      "colorsAndIcons": "顏色與圖示",
+      "savedPalettes": "已儲存的調色盤",
+      "iconLibraries": "圖示庫",
+      "globalStyling": "全域樣式",
+      "headingStyle": "標題 callout 樣式",
+      "inlineStyle": "行內 callout 樣式",
+      "blockStyle": "區塊 callout 樣式",
+      "createCallout": "建立 callout",
+      "cancel": "取消"
+    }
+  },
+  {
+    "code": "es",
+    "native": "Español",
+    "dir": "ltr",
+    "strings": {
+      "settings": "Ajustes",
+      "myCalloutTypes": "Mis tipos de callout",
+      "colorsAndIcons": "Colores e iconos",
+      "savedPalettes": "Paletas de colores guardadas",
+      "iconLibraries": "Bibliotecas de iconos",
+      "globalStyling": "Estilo global",
+      "headingStyle": "Estilo del callout de encabezado",
+      "inlineStyle": "Estilo del callout en línea",
+      "blockStyle": "Estilo del callout de bloque",
+      "createCallout": "Crear callout",
+      "cancel": "Cancelar"
+    }
+  },
+  {
+    "code": "pt",
+    "native": "Português",
+    "dir": "ltr",
+    "strings": {
+      "settings": "Configurações",
+      "myCalloutTypes": "Meus tipos de callout",
+      "colorsAndIcons": "Cores e ícones",
+      "savedPalettes": "Paletas de cores salvas",
+      "iconLibraries": "Bibliotecas de ícones",
+      "globalStyling": "Estilo global",
+      "headingStyle": "Estilo do callout de cabeçalho",
+      "inlineStyle": "Estilo do callout em linha",
+      "blockStyle": "Estilo do callout em bloco",
+      "createCallout": "Criar callout",
+      "cancel": "Cancelar"
+    }
+  },
+  {
+    "code": "fr",
+    "native": "Français",
+    "dir": "ltr",
+    "strings": {
+      "settings": "Paramètres",
+      "myCalloutTypes": "Mes types de callout",
+      "colorsAndIcons": "Couleurs et icônes",
+      "savedPalettes": "Palettes de couleurs enregistrées",
+      "iconLibraries": "Bibliothèques d’icônes",
+      "globalStyling": "Style global",
+      "headingStyle": "Style du callout de titre",
+      "inlineStyle": "Style du callout en ligne",
+      "blockStyle": "Style du callout de bloc",
+      "createCallout": "Créer le callout",
+      "cancel": "Annuler"
+    }
+  },
+  {
+    "code": "de",
+    "native": "Deutsch",
+    "dir": "ltr",
+    "strings": {
+      "settings": "Einstellungen",
+      "myCalloutTypes": "Meine Callout-Typen",
+      "colorsAndIcons": "Farben und Symbole",
+      "savedPalettes": "Gespeicherte Farbpaletten",
+      "iconLibraries": "Symbolbibliotheken",
+      "globalStyling": "Globaler Stil",
+      "headingStyle": "Stil für Überschrift-Callouts",
+      "inlineStyle": "Stil für Inline-Callouts",
+      "blockStyle": "Stil für Block-Callouts",
+      "createCallout": "Callout erstellen",
+      "cancel": "Abbrechen"
+    }
+  },
+  {
+    "code": "ru",
+    "native": "Русский",
+    "dir": "ltr",
+    "strings": {
+      "settings": "Настройки",
+      "myCalloutTypes": "Мои типы callout",
+      "colorsAndIcons": "Цвета и иконки",
+      "savedPalettes": "Сохранённые цветовые палитры",
+      "iconLibraries": "Библиотеки иконок",
+      "globalStyling": "Общий стиль",
+      "headingStyle": "Стиль callout-заголовка",
+      "inlineStyle": "Стиль встроенного callout",
+      "blockStyle": "Стиль блочного callout",
+      "createCallout": "Создать callout",
+      "cancel": "Отмена"
+    }
+  },
+  {
+    "code": "ja",
+    "native": "日本語",
+    "dir": "ltr",
+    "strings": {
+      "settings": "設定",
+      "myCalloutTypes": "マイcalloutタイプ",
+      "colorsAndIcons": "色とアイコン",
+      "savedPalettes": "保存済みのカラーパレット",
+      "iconLibraries": "アイコンライブラリ",
+      "globalStyling": "グローバルスタイル",
+      "headingStyle": "見出しcalloutのスタイル",
+      "inlineStyle": "インラインcalloutのスタイル",
+      "blockStyle": "ブロックcalloutのスタイル",
+      "createCallout": "calloutを作成",
+      "cancel": "キャンセル"
+    }
+  },
+  {
+    "code": "ko",
+    "native": "한국어",
+    "dir": "ltr",
+    "strings": {
+      "settings": "설정",
+      "myCalloutTypes": "내 callout 유형",
+      "colorsAndIcons": "색상 및 아이콘",
+      "savedPalettes": "저장된 색상 팔레트",
+      "iconLibraries": "아이콘 라이브러리",
+      "globalStyling": "전역 스타일",
+      "headingStyle": "제목 callout 스타일",
+      "inlineStyle": "인라인 callout 스타일",
+      "blockStyle": "블록 callout 스타일",
+      "createCallout": "callout 만들기",
+      "cancel": "취소"
+    }
+  },
+  {
+    "code": "it",
+    "native": "Italiano",
+    "dir": "ltr",
+    "strings": {
+      "settings": "Impostazioni",
+      "myCalloutTypes": "I miei tipi di callout",
+      "colorsAndIcons": "Colori e icone",
+      "savedPalettes": "Tavolozze di colori salvate",
+      "iconLibraries": "Librerie di icone",
+      "globalStyling": "Stile globale",
+      "headingStyle": "Stile del callout di intestazione",
+      "inlineStyle": "Stile del callout in linea",
+      "blockStyle": "Stile del callout a blocco",
+      "createCallout": "Crea callout",
+      "cancel": "Annulla"
+    }
+  },
+  {
+    "code": "tr",
+    "native": "Türkçe",
+    "dir": "ltr",
+    "strings": {
+      "settings": "Ayarlar",
+      "myCalloutTypes": "Callout türlerim",
+      "colorsAndIcons": "Renkler ve simgeler",
+      "savedPalettes": "Kaydedilmiş renk paletleri",
+      "iconLibraries": "Simge kitaplıkları",
+      "globalStyling": "Genel stil",
+      "headingStyle": "Başlık callout stili",
+      "inlineStyle": "Satır içi callout stili",
+      "blockStyle": "Blok callout stili",
+      "createCallout": "Callout oluştur",
+      "cancel": "İptal"
+    }
+  },
+  {
+    "code": "nl",
+    "native": "Nederlands",
+    "dir": "ltr",
+    "strings": {
+      "settings": "Instellingen",
+      "myCalloutTypes": "Mijn callout-types",
+      "colorsAndIcons": "Kleuren en pictogrammen",
+      "savedPalettes": "Opgeslagen kleurenpaletten",
+      "iconLibraries": "Pictogrambibliotheken",
+      "globalStyling": "Algemene stijl",
+      "headingStyle": "Stijl van kop-callout",
+      "inlineStyle": "Stijl van inline callout",
+      "blockStyle": "Stijl van blok-callout",
+      "createCallout": "Callout aanmaken",
+      "cancel": "Annuleren"
+    }
+  },
+  {
+    "code": "pl",
+    "native": "Polski",
+    "dir": "ltr",
+    "strings": {
+      "settings": "Ustawienia",
+      "myCalloutTypes": "Moje typy callout",
+      "colorsAndIcons": "Kolory i ikony",
+      "savedPalettes": "Zapisane palety kolorów",
+      "iconLibraries": "Biblioteki ikon",
+      "globalStyling": "Styl globalny",
+      "headingStyle": "Styl callout-nagłówka",
+      "inlineStyle": "Styl callout śródtekstowego",
+      "blockStyle": "Styl callout blokowego",
+      "createCallout": "Utwórz callout",
+      "cancel": "Anuluj"
+    }
+  },
+  {
+    "code": "uk",
+    "native": "Українська",
+    "dir": "ltr",
+    "strings": {
+      "settings": "Налаштування",
+      "myCalloutTypes": "Мої типи callout",
+      "colorsAndIcons": "Кольори та іконки",
+      "savedPalettes": "Збережені кольорові палітри",
+      "iconLibraries": "Бібліотеки іконок",
+      "globalStyling": "Загальний стиль",
+      "headingStyle": "Стиль callout-заголовка",
+      "inlineStyle": "Стиль вбудованого callout",
+      "blockStyle": "Стиль блокового callout",
+      "createCallout": "Створити callout",
+      "cancel": "Скасувати"
+    }
+  },
+  {
+    "code": "id",
+    "native": "Bahasa Indonesia",
+    "dir": "ltr",
+    "strings": {
+      "settings": "Pengaturan",
+      "myCalloutTypes": "Tipe callout saya",
+      "colorsAndIcons": "Warna dan ikon",
+      "savedPalettes": "Palet warna tersimpan",
+      "iconLibraries": "Pustaka ikon",
+      "globalStyling": "Gaya global",
+      "headingStyle": "Gaya callout heading",
+      "inlineStyle": "Gaya callout sebaris",
+      "blockStyle": "Gaya callout blok",
+      "createCallout": "Buat callout",
+      "cancel": "Batal"
+    }
+  },
+  {
+    "code": "sv",
+    "native": "Svenska",
+    "dir": "ltr",
+    "strings": {
+      "settings": "Inställningar",
+      "myCalloutTypes": "Mina callout-typer",
+      "colorsAndIcons": "Färger och ikoner",
+      "savedPalettes": "Sparade färgpaletter",
+      "iconLibraries": "Ikonbibliotek",
+      "globalStyling": "Global stil",
+      "headingStyle": "Stil för rubrik-callout",
+      "inlineStyle": "Stil för infogad callout",
+      "blockStyle": "Stil för block-callout",
+      "createCallout": "Skapa callout",
+      "cancel": "Avbryt"
+    }
+  },
+  {
+    "code": "ar",
+    "native": "العربية",
+    "dir": "rtl",
+    "strings": {
+      "settings": "الإعدادات",
+      "myCalloutTypes": "أنواع الـ callout الخاصة بي",
+      "colorsAndIcons": "الألوان والأيقونات",
+      "savedPalettes": "لوحات الألوان المحفوظة",
+      "iconLibraries": "مكتبات الأيقونات",
+      "globalStyling": "التنسيق العام",
+      "headingStyle": "نمط callout العنوان",
+      "inlineStyle": "نمط callout المضمّن",
+      "blockStyle": "نمط callout الكتلي",
+      "createCallout": "إنشاء callout",
+      "cancel": "إلغاء"
+    }
+  },
+  {
+    "code": "hi",
+    "native": "हिन्दी",
+    "dir": "ltr",
+    "strings": {
+      "settings": "सेटिंग्स",
+      "myCalloutTypes": "मेरे callout प्रकार",
+      "colorsAndIcons": "रंग और आइकन",
+      "savedPalettes": "सहेजे गए रंग पैलेट",
+      "iconLibraries": "आइकन लाइब्रेरी",
+      "globalStyling": "वैश्विक शैली",
+      "headingStyle": "शीर्षक callout की शैली",
+      "inlineStyle": "इनलाइन callout की शैली",
+      "blockStyle": "ब्लॉक callout की शैली",
+      "createCallout": "callout बनाएँ",
+      "cancel": "रद्द करें"
+    }
+  },
+  {
+    "code": "cs",
+    "native": "Čeština",
+    "dir": "ltr",
+    "strings": {
+      "settings": "Nastavení",
+      "myCalloutTypes": "Moje typy callout",
+      "colorsAndIcons": "Barvy a ikony",
+      "savedPalettes": "Uložené barevné palety",
+      "iconLibraries": "Knihovny ikon",
+      "globalStyling": "Globální styl",
+      "headingStyle": "Styl callout nadpisu",
+      "inlineStyle": "Styl vloženého calloutu",
+      "blockStyle": "Styl blokového calloutu",
+      "createCallout": "Vytvořit callout",
+      "cancel": "Zrušit"
+    }
+  },
+  {
+    "code": "ro",
+    "native": "Română",
+    "dir": "ltr",
+    "strings": {
+      "settings": "Setări",
+      "myCalloutTypes": "Tipurile mele de callout",
+      "colorsAndIcons": "Culori și pictograme",
+      "savedPalettes": "Palete de culori salvate",
+      "iconLibraries": "Biblioteci de pictograme",
+      "globalStyling": "Stil global",
+      "headingStyle": "Stilul callout-ului tip titlu",
+      "inlineStyle": "Stilul callout-ului inline",
+      "blockStyle": "Stilul callout-ului de tip bloc",
+      "createCallout": "Creați callout",
+      "cancel": "Anulare"
+    }
+  },
+  {
+    "code": "vi",
+    "native": "Tiếng Việt",
+    "dir": "ltr",
+    "strings": {
+      "settings": "Cài đặt",
+      "myCalloutTypes": "Các loại callout của tôi",
+      "colorsAndIcons": "Màu sắc và biểu tượng",
+      "savedPalettes": "Bảng màu đã lưu",
+      "iconLibraries": "Thư viện biểu tượng",
+      "globalStyling": "Kiểu chung",
+      "headingStyle": "Kiểu callout tiêu đề",
+      "inlineStyle": "Kiểu callout nội tuyến",
+      "blockStyle": "Kiểu callout dạng khối",
+      "createCallout": "Tạo callout",
+      "cancel": "Hủy"
+    }
+  },
+  {
+    "code": "th",
+    "native": "ไทย",
+    "dir": "ltr",
+    "strings": {
+      "settings": "การตั้งค่า",
+      "myCalloutTypes": "ประเภท callout ของฉัน",
+      "colorsAndIcons": "สีและไอคอน",
+      "savedPalettes": "ชุดสีที่บันทึกไว้",
+      "iconLibraries": "คลังไอคอน",
+      "globalStyling": "สไตล์ส่วนกลาง",
+      "headingStyle": "สไตล์ callout หัวข้อ",
+      "inlineStyle": "สไตล์ callout อินไลน์",
+      "blockStyle": "สไตล์ callout แบบบล็อก",
+      "createCallout": "สร้าง callout",
+      "cancel": "ยกเลิก"
+    }
+  },
+  {
+    "code": "fa",
+    "native": "فارسی",
+    "dir": "rtl",
+    "strings": {
+      "settings": "تنظیمات",
+      "myCalloutTypes": "انواع callout من",
+      "colorsAndIcons": "رنگ‌ها و نمادها",
+      "savedPalettes": "پالت‌های رنگ ذخیره‌شده",
+      "iconLibraries": "کتابخانه‌های نماد",
+      "globalStyling": "سبک سراسری",
+      "headingStyle": "سبک callout عنوان",
+      "inlineStyle": "سبک callout درون‌خطی",
+      "blockStyle": "سبک کال‌اوت بلوکی",
+      "createCallout": "ایجاد callout",
+      "cancel": "لغو"
+    }
+  },
+  {
+    "code": "hu",
+    "native": "Magyar",
+    "dir": "ltr",
+    "strings": {
+      "settings": "Beállítások",
+      "myCalloutTypes": "Callout-típusaim",
+      "colorsAndIcons": "Színek és ikonok",
+      "savedPalettes": "Mentett színpaletták",
+      "iconLibraries": "Ikonkönyvtárak",
+      "globalStyling": "Globális stílus",
+      "headingStyle": "Címsor callout stílusa",
+      "inlineStyle": "Beágyazott callout stílusa",
+      "blockStyle": "Blokk callout stílusa",
+      "createCallout": "Callout létrehozása",
+      "cancel": "Mégse"
+    }
+  },
+  {
+    "code": "da",
+    "native": "Dansk",
+    "dir": "ltr",
+    "strings": {
+      "settings": "Indstillinger",
+      "myCalloutTypes": "Mine callout-typer",
+      "colorsAndIcons": "Farver og ikoner",
+      "savedPalettes": "Gemte farvepaletter",
+      "iconLibraries": "Ikonbiblioteker",
+      "globalStyling": "Global stil",
+      "headingStyle": "Stil for overskrift-callout",
+      "inlineStyle": "Stil for indlejret callout",
+      "blockStyle": "Stil for blok-callout",
+      "createCallout": "Opret callout",
+      "cancel": "Annuller"
+    }
+  },
+  {
+    "code": "nb",
+    "native": "Norsk bokmål",
+    "dir": "ltr",
+    "strings": {
+      "settings": "Innstillinger",
+      "myCalloutTypes": "Mine callout-typer",
+      "colorsAndIcons": "Farger og ikoner",
+      "savedPalettes": "Lagrede fargepaletter",
+      "iconLibraries": "Ikonbiblioteker",
+      "globalStyling": "Global stil",
+      "headingStyle": "Stil for overskrift-callout",
+      "inlineStyle": "Stil for callout i teksten",
+      "blockStyle": "Stil for blokk-callout",
+      "createCallout": "Opprett callout",
+      "cancel": "Avbryt"
+    }
+  },
+  {
+    "code": "el",
+    "native": "Ελληνικά",
+    "dir": "ltr",
+    "strings": {
+      "settings": "Ρυθμίσεις",
+      "myCalloutTypes": "Οι τύποι callout μου",
+      "colorsAndIcons": "Χρώματα και εικονίδια",
+      "savedPalettes": "Αποθηκευμένες παλέτες χρωμάτων",
+      "iconLibraries": "Βιβλιοθήκες εικονιδίων",
+      "globalStyling": "Καθολικό στυλ",
+      "headingStyle": "Στυλ callout επικεφαλίδας",
+      "inlineStyle": "Στυλ ενσωματωμένου callout",
+      "blockStyle": "Στυλ callout μπλοκ",
+      "createCallout": "Δημιουργία callout",
+      "cancel": "Ακύρωση"
+    }
+  },
+  {
+    "code": "bg",
+    "native": "Български",
+    "dir": "ltr",
+    "strings": {
+      "settings": "Настройки",
+      "myCalloutTypes": "Моите типове callout",
+      "colorsAndIcons": "Цветове и икони",
+      "savedPalettes": "Запазени цветови палитри",
+      "iconLibraries": "Библиотеки с икони",
+      "globalStyling": "Глобален стил",
+      "headingStyle": "Стил на callout-заглавие",
+      "inlineStyle": "Стил на вграден callout",
+      "blockStyle": "Стил на блоков callout",
+      "createCallout": "Създаване на callout",
+      "cancel": "Отказ"
+    }
+  },
+  {
+    "code": "ms",
+    "native": "Bahasa Melayu",
+    "dir": "ltr",
+    "strings": {
+      "settings": "Tetapan",
+      "myCalloutTypes": "Jenis callout saya",
+      "colorsAndIcons": "Warna dan ikon",
+      "savedPalettes": "Palet warna tersimpan",
+      "iconLibraries": "Pustaka ikon",
+      "globalStyling": "Gaya global",
+      "headingStyle": "Gaya callout tajuk",
+      "inlineStyle": "Gaya callout sebaris",
+      "blockStyle": "Gaya callout blok",
+      "createCallout": "Cipta callout",
+      "cancel": "Batal"
+    }
+  },
+  {
+    "code": "fi",
+    "native": "Suomi",
+    "dir": "ltr",
+    "strings": {
+      "settings": "Asetukset",
+      "myCalloutTypes": "Omat callout-tyypit",
+      "colorsAndIcons": "Värit ja kuvakkeet",
+      "savedPalettes": "Tallennetut väripaletit",
+      "iconLibraries": "Kuvakekirjastot",
+      "globalStyling": "Yleistyyli",
+      "headingStyle": "Otsikko-calloutin tyyli",
+      "inlineStyle": "Rivinsisäisen calloutin tyyli",
+      "blockStyle": "Lohkocalloutin tyyli",
+      "createCallout": "Luo callout",
+      "cancel": "Peruuta"
+    }
+  }
+]
