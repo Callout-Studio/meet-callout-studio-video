@@ -1,0 +1,66 @@
+TWO REFERENCE FILMS STUDIED FOR THEIR MOTION (watched frame by frame, 24 fps)
+Take the grammar. Never copy their pictures, words, brand or layout.
+
+A. "Introducing Explore" (56.5 s)
+ 0.0-3.4   Statement alone in the middle, 67% of the frame wide. Named cursors drift in. The sentence is edited in place
+           ("a good idea" -> "everyone's good ideas"): the words slide apart to make room.
+ 3.4-4.5   Cards sweep in from the right along an ellipse with motion blur. The sentence fades in 5 frames as the first card passes
+           under it. A new title builds in the hole of the ring: chip, small line, big word, 2-3 frames apart.
+ 4.5-6.9   16 cards orbit the title and slow down.
+ 6.9-8.1   The title fades. The ring keeps turning: one card comes forward and grows into the hero, its neighbours swing out to the
+           sides, the rest fold behind it. Only then do the page's header, button and text fade in.  >> CONTENT FIRST, INTERFACE LAST.
+ 14.2-15.3 A word in the heading is a dropdown. Picking another value: all cards leave, the new ones are dealt from one pile into a grid.
+ 16.1-17.7 The page scrolls, faster and faster, with vertical blur, until it runs out, and the next statement rises from below IN THE SAME
+           SCROLL and brakes in the middle. The statement belongs to the same page.
+ 18.0-20.0 Last words turn italic when the cursor touches them, small ring-shaped confetti.
+ 20.2-20.9 Vertical push: statement out at the top, a piece of real UI (page title + two tabs) enters HUGE with no window around it.
+ 21.1      Click: the underline slides between tabs in 5 frames.
+ 21.9      Hard cut in scale: the same title and tabs, now small in the corner of the complete page, which settles for 10 frames
+           (scale 1.04 -> 1). Same words + cursor still moving = invisible cut.
+ 24.1-25.3 Click on a card (thin ring at the click). The card lifts, grows to a window, a side panel slides out of its edge, the page
+           behind dims. The camera keeps pushing into the panel.
+ 26.3-27.3 The object detaches as a tilted copy, flies to its new place and straightens; the old window slides out and blurs.
+ 34-38     One gesture changes everything: the sun travels an arc and the page goes from cream to orange to night.
+ 42.96     Hard cut to a macro: one button at about 6x, only the window's corner and empty background. The cursor flies in, clicks.
+ 44.04     Hard cut back, the camera still easing out from 1.3x to 1.
+ 46.7-48.0 The whole window shrinks into its own small card inside a gallery; the other cards slide aside to make room.
+ 49.6-50.4 The whole page whips left in 0.7 s with horizontal blur, the frame is EMPTY for a moment, then the statement's words come one
+           by one: each fades in and rises about 10 px, 4 frames apart.
+ 52.3-53.7 Statement whips left, 0.4 s of empty frame, a dot appears, grows into the mark, the name follows.
+
+B. "Whiteboards, Sheets, and Data" (57.8 s)
+ 0-3       A chip and a word, typed by a named cursor. The word then collapses and opens into a row of small icons.
+ 4.9-6.7   Icons leave one by one (every 2 frames). Two cursors DRAG the two lines of the next statement in from both sides as tilted
+           selection boxes (15 degrees -> 0) and drop them in place.
+ 7-9       The next app's grid lines fade in behind the statement, before the app itself: the background announces the place.
+ 9.6-10.6  A comment pin pops, opens into a card; the camera pushes in; the statement stays, huge and cropped by the left edge, behind it.
+ 10.8-13.9 Typing. "@Claude" turns into a chip the moment it is complete.
+ 14.0-15.1 Everything whips left; on the empty grid a cursor enters from the right, same direction, and starts to draw.
+ 15.7-17.3 It draws a path; notes unfold along it; the camera pulls back and ONLY THEN title, toolbar and tabs slide in from the edges.
+ 21.7-22.8 The window slides out left; the next statement is already standing where the window's edge uncovers it.
+ 24-26.5   A chat bubble pops over the statement, which goes out of focus behind it.
+ 26.6-27.1 The bubble glides to a place, and there it is inside the real app window. (The object lands, the interface appears around it.)
+ 29.0-29.8 The side column slides off, the sheet takes the whole frame; cells fill row by row, 2 frames apart.
+ 33.4-36.5 The statement moves aside; the dashboard builds from slivers: cards widen from 0, numbers count, lines draw. Then the window
+           chrome arrives from the top as the camera pulls back.
+ 37.3-37.9 Push-in to 2.1x on the clicked button; a panel slides in.
+ 40.7-43.2 A page is scrolled; every chart animates when it comes into view.
+ 43.6-44.7 Push to the window's top right corner until the corner and empty background are visible (4x). The cursor grows with it.
+ 45.8-48.1 Click: 2 frames of zoom, then dozens of logos BURST from the button's exact place towards the camera, float, and the camera flies
+           through them. What is close to the lens is big and out of focus. The frame empties and the next statement fades in.
+ 50, 51    One word of the statement is selected (highlight) and retyped: Plan -> Build -> Work.
+ 53.7-55.2 The statement scrolls up and out, a dot becomes the mark, the name is typed letter by letter.
+
+WHAT BOTH FILMS DO, AND MINE SHOULD
+ 1. Content first, interface last. Interface leaves first, content stays and takes over the whole frame.
+ 2. A transition is ONE move shared by both sides: same direction, same speed at the cut, 0.35-0.7 s, ease-in to leave, ease-out to arrive,
+    motion blur only at the peak. Often 0.1-0.4 s of empty page between them.
+ 3. Something is carried across every cut: a word, a card, a cursor, a colour.
+ 4. Three sizes: whole window, one panel, and a MACRO of one single control on an empty background (entered and left by a hard cut on the action).
+ 5. A statement is a scene of its own: one line, 52-72% of the frame wide, nothing around it, words arriving one by one, and then something
+    HAPPENS to one of its words (selected, retyped, turned into something).
+ 6. The next place announces itself in the background (its grid, its colour) before it arrives.
+ 7. Clicking always starts something: a thin ring, the camera pushes, chrome slides away.
+ 8. Depth: near things blurred and large, the previous layer goes out of focus behind the new one. Used rarely.
+ 9. One big wow about every 12-15 seconds: ring of cards, day to night, flight through a cloud of logos.
+10. The interface is REAL and complete in wide shots: real names, real rows, real text. No placeholder bars anywhere.
