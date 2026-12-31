@@ -16,7 +16,8 @@ import { fileURLToPath } from "node:url";
 
 export const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "../..");
 export const PORT = 9333;
-const profile = path.join(root, "obsidian/profile"), vault = path.join(root, "obsidian/Notes");
+export const vault = path.join(root, "obsidian/Notes");
+const profile = path.join(root, "obsidian/profile");
 const plugin = process.env.PLUGIN_DIR;
 
 /** The main process of OUR Obsidian: the one started with our profile folder. */
