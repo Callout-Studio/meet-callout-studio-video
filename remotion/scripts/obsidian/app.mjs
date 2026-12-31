@@ -26,7 +26,7 @@ async function turn() {
 /** Run `work(ob)` with the app to itself, and leave it tidy. */
 export async function drive(work) {
 	await turn();
-	const link = await connect();
+	const link = await connect().catch((error) => { rmSync(lock, { recursive: true, force: true }); throw error; });
 	const { browser, page, session } = link;
 	const failed = [];
 	page.on("pageerror", (e) => failed.push(e.message));

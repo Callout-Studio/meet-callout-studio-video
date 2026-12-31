@@ -8,9 +8,7 @@
 import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
-import { endpoint, root } from "./launch.mjs";
-
-const vault = path.join(root, "obsidian/Notes");
+import { endpoint, root, vault } from "./launch.mjs";
 
 /** Preset colours of the plugin, light and dark (src/utils/colorPalettes.ts). */
 const PALETTE = {
